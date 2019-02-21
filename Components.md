@@ -1,31 +1,13 @@
-São módulos reutilizáveis de códigos, por exemplo queremos criar algo que seja reutilizável tipo um card, aí todas vezes que seja necessário utilizar basta chamar esse component
 
-Tá eu sei isso não é nada fácil de entender com essa supeer explicação, esse é o tipo de coisa que é melhor explicado com um exemplo. 
+São módulos reutilizáveis de códigos, por exemplo queremos criar algo que seja reutilizável como um card, aí todas vezes que seja necessário utilizar basta chamar usar esse component.
 
 ```javascript
 import React, { Component } from 'react';
-import axios from 'axios';
-
-import DogList from './DogList'
-
-
 class Dog extends Component {
-    
- 
-
-    render(){
-
-        // console.log(this.state.dogs)
-
+   
+    render(){      
         return (
-            <div>
-                <h1>
-                    Hello, Friend
-                </h1>
-                {console.log(this.state.dogs)}
-                {Object.keys(this.state.dogs).map((dog, index) => 
-                <DogList key={index} breed={dog}/>)}
-                {/* <img src={this.state.image_url} alt={this.props.breed}/> */}
+            <div>                              
             </div>
         );
     }
@@ -34,4 +16,114 @@ class Dog extends Component {
 ```
 
 
-export default Dog;
+
+
+Outros conceitos que tem grande importância trabalhando com components são:
+
+ - estados
+ - ciclo de vida
+ - props
+
+Estados podem ser abstraídos como objeto que guarda informações do component:
+
+```javascript
+  
+state = {
+
+	image: {
+		name: "",
+		url: "",
+	},
+	
+	name: {
+	}
+}
+
+```
+
+
+Para acessá-lo basta usar:
+
+```javascript
+	this.state.name
+```
+
+E para definir um estado:
+
+```javascript
+this.setState({
+
+	image_url: 'www.site.com.br/img.jpg'
+
+})
+```
+
+
+```javascript
+	this.setState({
+
+		image : {
+			name: 'Google',
+			url: 'www.google.com'
+		}
+	})
+```
+
+Os métodos do ciclo de vida nos permitem acessar um component em um determinado momento, posicionado antes do método render do component:
+
+```javascript
+import React, { Component } from 'react';
+class Dog extends Component {
+
+	componentDidMount(){
+
+		this.fetch_imgs(this.props.match.params.name)
+
+	}   
+   
+    render(){      
+        return (
+            <div>                              
+            </div>
+        );
+    }
+
+}
+```
+
+Exemplo de uso :
+
+Usar o próprio construtor:
+
+```javascript
+constructor(props) {
+  super(props);
+  // Don't call this.setState() here!
+  this.state = { counter: 0 };
+  this.handleClick = this.handleClick.bind(this);
+}
+```
+
+Após o component ser montado:
+
+```javascript
+componentDidMount(){
+
+this.fetch_imgs(this.props.match.params.name)
+
+}
+```
+Após modificação
+```javascript
+componentDidUpdate(prevProps) {
+  // Typical usage (don't forget to compare props):
+  if (this.props.userID !== prevProps.userID) {
+    this.fetchData(this.props.userID);
+  }
+}
+```
+
+
+
+
+
