@@ -57,9 +57,9 @@ Seja em component baseado em função:
 Ou no construtor de um component baseado em classes.
 
 ```javascript
-    class myComponent extends Component {
+class myComponent extends Component {
 
-  constructor(props) {
-    super(props)
+    constructor(props) {
+        super(props)
 ```
 
