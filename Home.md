@@ -16,3 +16,7 @@ Esse projeto tem fins didáticos relacionados ao Framework React. Serão abordad
 # React
 
 [Modern React With Redux](Modern-React-with-Redux-%5B2020-Update%5D)
+
+# AWS Serverless
+
+[AWS Serverless APIs & Apps - A Complete Introduction](aws-serverless)
