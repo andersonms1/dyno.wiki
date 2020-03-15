@@ -101,3 +101,8 @@ Em **App clients** desabilitar **Generate client secret**. Se for uma aplicaçã
 
 **Refresh token**: Usado para ter acesso aos demais tokens.
 
+### SDK
+
+[Usage Git](https://github.com/aws-amplify/amplify-js/tree/master/packages/amazon-cognito-identity-js)
+
+
