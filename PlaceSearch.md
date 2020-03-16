@@ -169,3 +169,65 @@ zoo
             }
          ],
 ``` -->
+
+
+# Proposta 1: Dados coletados
+
+* Não é possível pesquisar exatamente por um municipio. O que pode ser feito é determinar um ponto e um raio e coletar as informações dentro desse raio. Como na imagem 2.
+
+[[imgs/PlaceSearch/raio.png]]
+
+É então retornardo as informações da localização:
+
+```json
+
+"icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/cafe-71.png",
+         "id" : "482d46536a58bae9e6ce62f10c812838ffe51045",
+         "name" : "Iaga Arte Café",
+         "opening_hours" : {
+            "open_now" : false
+         },
+         "photos" : [
+            {
+               "height" : 4608,
+               "html_attributions" : [
+                  "\u003ca href=\"https://maps.google.com/maps/contrib/110764408844982933468\"\u003eDimas Silva\u003c/a\u003e"
+               ],
+               "photo_reference" : "CmRaAAAAUAcK_h_6ySlzsX5koA1WuSMR8a8m1ltgzKxSdwcN57THp325fbZEI0uB9X8BBXPYoqVfeFE6vcGW7N-tHKECL8tePMtfo6YCY0Ya5gWrFuG9MTUf6plGs0DcLJTEzlwYEhBzrl0ExHK7wtQx5fSei6urGhTBFLxjuap_guBMs2SLW4jFOP7PaQ",
+               "width" : 2592
+            }
+         ],
+      {
+         "geometry" : {
+            "location" : {
+               "lat" : -15.756545,
+               "lng" : -47.8919017
+            },
+            "viewport" : {
+               "northeast" : {
+                  "lat" : -15.7552617697085,
+                  "lng" : -47.8905556197085
+               },
+               "southwest" : {
+                  "lat" : -15.7579597302915,
+                  "lng" : -47.8932535802915
+               }
+            }
+         }
+``` 
+
+* Essas informações são tratadas e passadas em txt em formato que possam ser lidas mais facilmente por outros sofwares.
+
+# Proposta 2: Website
+
+* Plataforma web que apresente as informações coletadas: 
+
+## 1 Através de mapeamento da área
+
+[[imgs/PlaceSearch/raio.png]]
+
+## 2 Mapas de calor
+
+[[imgs/PlaceSearch/heatmap.png]]
+
+
