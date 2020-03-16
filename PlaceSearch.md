@@ -173,7 +173,9 @@ zoo
 
 # Proposta 1: Dados coletados
 
-* Não é possível pesquisar exatamente por um municipio. O que pode ser feito é determinar um ponto e um raio e coletar as informações dentro desse raio. Como na imagem 2.
+* Não é possível pesquisar exatamente por um município. O que pode ser feito é determinar um ponto e um raio e coletar as informações dentro desse raio. Como na imagem 2.
+
+**Obs:** É aconselhado definir os tipos dos estabelecimentos desejados, evitando sobrecarga de respostas que pode elevar o preço das consultas.
 
 [[imgs/PlaceSearch/raio.png]]
 
@@ -216,17 +218,21 @@ zoo
          }
 ``` 
 
-* Essas informações são tratadas e passadas em txt em formato que possam ser lidas mais facilmente por outros sofwares.
+* Essas informações são tratadas e passadas em txt em formato que possam ser lidas mais facilmente por outros softwares.
 
 # Proposta 2: Website
 
-* Plataforma web que apresente as informações coletadas: 
+* Plataforma web que apresente as informações coletadas:
 
-## 1 Através de mapeamento da área
+1. Gerando uma apresentação para os dados criando uma representação visual e agradável aos usuários e interessados.
+
+2. Aumentando confiabilidade dos dados coletas por estarem expresso e bem definidos.
+
+## 1_ Através de mapeamento da área
 
 [[imgs/PlaceSearch/raio.png]]
 
-## 2 Mapas de calor
+## 2_ Mapas de calor
 
 [[imgs/PlaceSearch/heatmap.png]]
 
