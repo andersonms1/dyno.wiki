@@ -38,3 +38,101 @@
 |     `cref→` | `this.${1:refName}Ref = React.createRef()`                                          |
 |     `fref→` | `const ref = React.createRef()`                                                     |
 |      `bnd→` | `this.methodName = this.methodName.bind(this)`                                      |
+
+
+## Console
+
+| Prefix | Method                              |
+| -----: | ----------------------------------- |
+| `clg→` | `console.log(object)`               |
+| `clo→` | `console.log("object", object)`     |
+
+## React Components
+
+### `rcc`
+
+```javascript
+import React, { Component } from 'react'
+
+export default class FileName extends Component {
+  render() {
+    return <div>$2</div>
+  }
+}
+```
+
+### `rce`
+
+```javascript
+import React, { Component } from 'react'
+
+export class FileName extends Component {
+  render() {
+    return <div>$2</div>
+  }
+}
+
+export default $1
+```
+
+### `rafc`
+
+```javascript
+import React from 'react'
+
+export const $1 = () => {
+  return <div>$0</div>
+}
+```
+
+### `rafce`
+
+```javascript
+import React from 'react'
+
+const $1 = () => {
+  return <div>$0</div>
+}
+
+export default $1
+```
+
+### `rcredux`
+
+```javascript
+import React, { Component } from 'react'
+import { connect } from 'react-redux'
+
+export class FileName extends Component {
+  render() {
+    return <div>$4</div>
+  }
+}
+
+const mapStateToProps = state => ({})
+
+const mapDispatchToProps = {}
+
+export default connect(mapStateToProps, mapDispatchToProps)(FileName)
+```
+
+### `rfcredux`
+
+```javascript
+import React, { Component } from 'react'
+import { connect } from 'react-redux'
+
+export const FileName = () => {
+  return (
+    <div>
+      $4
+    </div>
+  )
+}
+
+const mapStateToProps = state => ({})
+
+const mapDispatchToProps = {}
+
+export default connect(mapStateToProps, mapDispatchToProps)(FileName)
+```
