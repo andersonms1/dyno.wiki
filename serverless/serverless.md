@@ -30,3 +30,40 @@ Existe dois tipos de indexes secundárias.
 * **Global Secondary Indexes(GSI):** Com sort e partition keys diferentes das apresentadas na tabela?
 
 [[imgs/gsi.png]]
+
+
+## Modelando o "Fire airbnb"
+
+### 1 Pensar nos casos de uso
+
+* Pesquisar por localização
+* Pesquisar informação de localização especifica
+* Pesquisar o booking
+* Reservar propriedade para um periodo
+* Verificar o meu histórico de bookings
+
+* Donos podem listar propiedades
+* Podem adicionar novas proriedades
+
+### 2 Padrões de acesso
+
+[[imgs/entidade-relacionamento.png]]
+
+#### Queries
+
+* Pesquisar por localização
+* Pesquisar propriedade por id
+* Pesquisar propriedade bookings
+* Pesquisar historico de bookings do usuário
+* Pesquisar propriedades do proprietario 
+
+#### Writes
+
+* Registrar propriedade
+* Alugar propriedade
+
+### 3 Modelagem
+
+[[imgs/modelagem.png]]
+
+### 4 Repeat - Review - Repeat
