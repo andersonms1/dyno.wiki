@@ -71,3 +71,5 @@ Existe dois tipos de indexes secundárias.
 ## References
 
 ### [NoSQL Workbench for Amazon DynamoDB – Available in Preview](https://aws.amazon.com/pt/blogs/aws/nosql-workbench-for-amazon-dynamodb-available-in-preview/)
+
+### [Documentation](https://docs.aws.amazon.com/dynamodb/index.html)
