@@ -73,3 +73,8 @@ Existe dois tipos de indexes secundárias.
 ### [NoSQL Workbench for Amazon DynamoDB – Available in Preview](https://aws.amazon.com/pt/blogs/aws/nosql-workbench-for-amazon-dynamodb-available-in-preview/)
 
 ### [Documentation](https://docs.aws.amazon.com/dynamodb/index.html)
+
+### [AWS re:Invent 2019: [REPEAT 1] Amazon DynamoDB deep dive: Advanced design patterns (DAT403-R1)](https://www.youtube.com/watch?v=6yqfmXiZTlM)
+
+### [AWS re:Invent 2018: Amazon DynamoDB Under the Hood: How We Built a Hyper-Scale Database (DAT321)](https://www.youtube.com/watch?v=yvBR71D0nAQ&feature=youtu.be)
+### [AWS re:Invent 2018: Amazon DynamoDB Deep Dive: Advanced Design Patterns for DynamoDB (DAT401)](https://www.youtube.com/watch?v=yvBR71D0nAQ&feature=youtu.be)
