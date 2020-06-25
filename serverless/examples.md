@@ -88,6 +88,8 @@ Bootstrap a React application on AWS. This sample automatically provisions a Ser
 
 This workshop shows you how to build a Web Application that demonstrates how easy it is to create data driven web applications all with no servers. You will build a serverless web application that lets users search for popular tourist destinations. The application will use AWS AppSync and the AWS Serverless platform to provide real-time weather … https://www.youtube.com/watch?v=sQN28…
 
+## [ChatQLv2: An AWS AppSync Chat Starter App written in React](https://github.com/amazon-archives/aws-appsync-chat-starter-react)
+
 ## [ChatBot](https://tylermcginnis.com/building-chatbots-with-react-aws/)
 
 In this tutorial, I’ll walk through how to leverage AWS Amplify, AWS Lambda, & Amazon Lex to build a functioning chatbot!
