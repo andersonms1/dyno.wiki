@@ -4,8 +4,30 @@
 
 ## Debuging with console.log()
 
+### Object names
+
 Ao "printar" um objeto não aparece as suas propriedades, uma maneira é colocar entre {}
 
 ```javascript
 console.log({obj1, obj2, obj3})
 ```
+
+### Coloring 
+👍 ❤️ 😏 😎 🥶 😱 🤭 😵 🤢 👾 💩 
+```javascript
+console.log("%c styled", "color: orange; font-weight: bold")
+```
+
+### Trace
+
+Se for definido em uma função mostra sua definições e chamadas.
+
+```javascript
+console.trace("Called here!")
+```
+### Table
+
+```javascript
+console.table(object)
+```
+
